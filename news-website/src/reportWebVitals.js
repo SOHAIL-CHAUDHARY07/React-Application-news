@@ -11,4 +11,4 @@ const reportWebVitals = onPerfEntry => {
 };
 
 export default reportWebVitals({
-  base: "React-Application-news",})
+  base: "/React-Application-news",})
